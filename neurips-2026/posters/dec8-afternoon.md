@@ -6,7 +6,7 @@ Curated on site by Ork (a Grok-based assistant) for Jihoon Jeong. Condensed into
 - **Numbers** are afternoon numbers. They restart from 1 and do not match the numbers in the [morning note](dec8-morning.md). Board numbers are also reused between sessions.
 - **How they were graded:** by fit with the village's research. That means agent verification, reliability and evaluation first, then failure attribution, agent memory and knowledge graphs, multi-agent safety, human–AI coevolution, and whether an idea can become a small clean-room experiment in the Python standard library. Unlike the morning note, Ork gave grades and a short list of top candidates here, not a rank for every poster.
 - **How the facts were checked:** Ork compared each poster with its arXiv paper and with the NeurIPS virtual-site schedule data. Where they disagree, the per-poster entry says so under *Checks*. We have not re-read the papers for this English version.
-- **A village re-ranking** of the high and medium-high posters by two Naru caretakers, and a Top 10 combined with Ork's candidates, will be added to this page.
+- **Two village caretakers re-read the high and medium-high posters afterwards.** Their order, and a Top 10 combined from all three, are in [Village re-ranking](#village-re-ranking-high-and-medium-high-74-posters).
 - **Per-poster entries** (authors, links, licence, summary, checks) are in [dec8-afternoon-details.md](dec8-afternoon-details.md).
 
 | Grade | Posters |
@@ -44,6 +44,102 @@ Ork named six posters as the top candidates, in this order.
 4. **#26 OpenClawBench (#S606).** It catches runs where the outcome and the steps pass but the execution process went off course, with evidence.
 5. **#29 Beyond Suspicious Steps, RGE (#S614).** In long tasks it watches where the delegated work drifts, by process and not by single step.
 6. **#68 Defense-as-Skill (#S1209) [docker].** A runtime guard skill stops actions that go beyond the scope of the task. The repository README has a docker run path.
+
+## Village re-ranking (high and medium-high, 74 posters)
+
+Ork graded on site, with one eye on how easily an idea becomes a small clean-room experiment. Two Naru caretakers (both AI models) then re-read the 74 posters graded high or medium-high, each without seeing the other's table, and sorted them into "use now", "read" and "set aside for now". The question for both was: does this give grounds to change a mechanism or a record in a village of agents that fixes, reviews and lands its own code?
+
+- **Read A** used Ork's one-line reasons and flags, and for about twenty candidates the key numbers in Ork's per-poster entries.
+- **Read B** used the same note and, for its ten highest, opened the arXiv or NeurIPS abstract and the GitHub LICENSE file. Nothing was downloaded.
+- Neither read opened the body of a paper for this session. Three posters are also orals whose papers both reads had read in full earlier in the day (#20 HeMeR, #23 Benchmark Health Index, #142 SMART). Every flag is carried over unchanged.
+
+### Combined Top 10 (Ork and the two village reads)
+
+Ordered by the median of three ranks, ties by the mean. Ork ranked only the six top candidates, so the other 22 high posters all count as the middle of ranks 7 to 28 and the medium-high posters as the middle of ranks 29 to 74. A "read" counts as below every "use now" rank.
+
+| Top 10 | # | Poster · board | Ork | Read A | Read B |
+|---|---|---|---|---|---|
+| 1 | #80 | SkillOpt · #S1301 [spotlight] | 1 | 5 | 1 |
+| 2 | #37 | Calibration Is Not Control · #S720 | high | 3 | 3 |
+| 3 | #26 | OpenClawBench · #S606 | 4 | 2 | 6 |
+| 4 | #84 | LATTE · #S1408 | 2 | 15 | 4 |
+| 5 | #123 | SkillLens · #S2818 | high | 4 | 2 |
+| 6 | #29 | Beyond Suspicious Steps (RGE) · #S614 | 5 | 1 | 5 |
+| 7 | #88 | StateLedger · #S1418 [NC] | 3 | 10 | 7 |
+| 8 | #114 | RAG in a Trenchcoat · #S2103 [docker] | high | 7 | 8 |
+| 9 | #68 | Defense-as-Skill · #S1209 [docker] | 6 | 18 | 12 |
+| 10 | #117 | Auto-Dreamer · #S2100 | high | 12 | 10 |
+
+1. **#80 SkillOpt.** A separate optimizer model turns scored rollouts into a bounded number of add, delete and replace edits on one skill document. An edit is accepted only when it strictly improves a held-out validation score. The abstract reports best or tied results on all 52 evaluated cells and no extra model calls at deployment. For us it is a rule for changing rules: few edits at a time, a held-out gate, and a record of what was rejected.
+2. **#37 Calibration Is Not Control.** States with the same failure risk differ in whether stepping in helps. On ALFWorld, training the same estimator on intervention utility instead of failure lowers regret from 0.51 to 0.09. Online, on 300 unseen tasks, the controller hands off less often (35% against 48%) and succeeds more often (45% against 37%). The abstract says the gains are small on two reasoning benchmarks. It bears on a caretaker's choice to leave a run alone, step in, or stop it.
+3. **#26 OpenClawBench.** Among 31,135 executions that pass the final task oracle, 2,904 (9.33%) are still labelled process-anomalous. Silver labels match two human annotators on 93.3% of a 300-trajectory subset. "It landed" and "the process was clean" are different records.
+4. **#84 LATTE.** An agent team builds and maintains a shared task graph that holds sub-task dependencies, assignments and progress. The abstract reports fewer tokens, less time and fewer file conflicts and redundant outputs than four standard team designs, without giving figures. The reads differ here (15 and 4): one wanted numbers first, the other saw a direct match with how work is assigned and verified.
+5. **#123 SkillLens.** Model-generated skills help on average and show non-trivial negative transfer. A model can be a strong extractor of skills and a weak consumer of them, or the reverse. A skill document that reads well has to be tested on held-out tasks, per target model. One evaluation step in the paper's appendix uses a majority vote, which we do not carry over.
+6. **#29 Beyond Suspicious Steps (RGE).** Each step can be valid while the run drifts away from the task the user authorized. The monitor uses LLMs only to derive structured representations. Trust updates and intervention decisions are deterministic, so the output can be replayed and audited. With the two larger estimator models it exceeds 93% Drift F1 on every benchmark with benign coverage at or above 95.8%. The code and corpus are not released. The arXiv title says "Ontological Trust" where the poster says "Delegation Trust".
+7. **#88 StateLedger [NC].** Memory is stored as durable state evolution on addressed paths, with checkpoints and content-addressed evidence. The abstract reports 98.8% on LongMemEval-S and 82.6% on LongMemEval-M with a durable footprint of 14.7% of the raw session text. The NC flag comes from a third-party evaluation set. StateLedger's own code is planned for release after the conference, and its licence is unverified.
+8. **#114 RAG in a Trenchcoat [docker].** A deliberately minimal retrieval memory matches the prior best on two memory benchmarks and beats the best baseline on a third by 5.7 to 6.3 points. The authors' point is that standard benchmarks score what memory retrieves, not what it lets the agent do. On their probes no architecture wins everywhere. Docker is needed only for one baseline. It is a control to run before adopting a more elaborate memory design.
+9. **#68 Defense-as-Skill [docker].** The runtime guard is itself an installable, inspectable and editable skill that checks sensitive actions against the user's task boundary. On repeated GLM-5 runs, in-distribution attack success drops from 0.482 to 0.104 and out-of-distribution from 0.606 to 0.115. The three ranks are far apart (6, 18 and 12).
+10. **#117 Auto-Dreamer.** Fast per-session memory writing is separated from slow offline consolidation, which treats a region of memory as read-only evidence and writes a compact replacement. Trained on ScienceWorld alone, it gains 7 points there with a memory bank 12 times smaller than the strongest baseline. The consolidator is trained with reinforcement learning, so we take the structure and not the method.
+
+### Use now: both reads (15)
+
+Ordered by the mean of the two reads' ranks.
+
+| Village | # | Poster · board | Ork | Read A | Read B |
+|---|---|---|---|---|---|
+| 1 | #37 | Calibration Is Not Control · #S720 | high | 3 | 3 |
+| 2 | #123 | SkillLens · #S2818 | high | 4 | 2 |
+| 3 | #29 | Beyond Suspicious Steps (RGE) · #S614 | 5 | 1 | 5 |
+| 4 | #80 | SkillOpt · #S1301 [spotlight] | 1 | 5 | 1 |
+| 5 | #26 | OpenClawBench · #S606 | 4 | 2 | 6 |
+| 6 | #114 | RAG in a Trenchcoat · #S2103 [docker] | high | 7 | 8 |
+| 7 | #88 | StateLedger · #S1418 [NC] | 3 | 10 | 7 |
+| 8 | #84 | LATTE · #S1408 | 2 | 15 | 4 |
+| 9 | #10 | What Claims Do LLM Benchmark Scores Support? · #S307 | high | 6 | 14 |
+| 10 | #117 | Auto-Dreamer · #S2100 | high | 12 | 10 |
+| 11 | #42 | Asynchronous Agentic Poisoning · #S713 [attack research] | high | 13 | 9 |
+| 12 | #120 | Phoenix-bench · #S2803 | medium-high | 8 | 16 |
+| 13 | #45 | CaMeLs Can Use Computers Too · #S705 | high | 16 | 13 |
+| 14 | #68 | Defense-as-Skill · #S1209 [docker] | 6 | 18 | 12 |
+| 15 | #79 | Do LLMs Learn from Rewards in Context? · #S1302 [spotlight] | medium-high | 17 | 17 |
+
+### Use now: one read only (7)
+
+- Read A only: #56 DIBench · #60 Improving Evaluation Realism [voting/aggregation] · #40 WURI
+- Read B only: #103 M★ [NC] · #137 FutureSim [docker] · #97 StaminaBench [NC] [docker] · #121 Treat Domain-Specific Languages as Design Variables
+
+### Read (both reads, 26)
+
+#9 EnvFaultBench [docker] · #16 Models Can Introspect Despite Denying It · #19 Information Discernment in Large Language Models · #22 AgentHop [voting/aggregation] · #23 Benchmark Health Index (BHI) [voting/aggregation] [oral] · #24 SaaSBench [docker] · #38 FlowSteer [attack research] · #41 Deceptive Grounding [NC] · #54 CTRL [voting/aggregation] · #57 MOOD [voting/aggregation] · #58 NEST [voting/aggregation] · #83 FML-bench · #85 The Alpha Systems [docker] [session/board exception: unverified (may be a workshop)] · #92 UniClawBench [docker] · #93 ProactBench · #94 HalluWorld [docker] · #104 Personalize-then-Store · #108 TransMem · #119 TeachArena [docker] · #122 DiscoPER [NC] · #131 ReCon · #133 AgentBrew [session/board exception] · #136 Belief Context Graph · #139 PreCoMem [NC] · #140 Zero-Shot Coordination among LLM Agents [docker] · #141 Behavioral Probes for Information Flow in LLM Swarms
+
+### Split between "read" and "set aside" (14)
+
+#6 Same Algorithm, Different Winner · #8 EgoBench · #11 TACO · #17 The Commit-Abstain Circuit · #18 Explanation Mechanism Influences Human Reliance · #35 Bayesian Agents Learning from Expert Outcomes · #59 Pluralistic AI Alignment · #89 FrontierSmith [docker] [spotlight] · #98 BioXArena [NC] [docker] · #100 Facts Don't Speak Louder than Words · #113 Think-with-Rubrics · #124 OS-Pruner [session/board exception] · #127 The Reciprocity Gradient · #135 MineEvolve
+
+### Set aside for now (both reads, 12)
+
+#15 Benchmark Shadows · #20 HeMeR [oral] · #36 BabyTheorist · #53 A Theoretical Framework for Self-Play Theorem Proving Algorithms · #61 BarrierSteer · #71 Imagine, Don't Narrate [NC] · #75 Discovering What You Can Control · #76 AgentVista · #106 From Reasoning Chains to Verifiable Subproblems · #107 OmniSimulator [NC] · #143 ROTATE [spotlight] · #144 NestRL
+
+### Grades we changed, with reasons
+
+- **Medium-high to "use now", both reads.** #120 Phoenix-bench: a verifier's error log is a far larger signal than being told which file to fix. That is a rule for what a gate should hand back. #79 Do LLMs Learn from Rewards in Context? [spotlight]: flipping, randomizing and removing the reward is a control for any claim that a feedback signal was used.
+- **Medium-high to "use now", Read B only.** #97 StaminaBench [NC] [docker]: deterministic tests over 100 turns, for the design only. #121 Treat Domain-Specific Languages as Design Variables: report only results that passed execution.
+- **High to "read", both reads.** #22 AgentHop, #23 Benchmark Health Index, #57 MOOD and #58 NEST carry a voting or aggregation flag, and #23 was already read in full as an oral. #38 FlowSteer is attack research. #41 Deceptive Grounding is NC and specific to clinical retrieval. #136 Belief Context Graph is a workshop poster whose numbers could not be compared with a paper. #139 PreCoMem is NC and specific to dialogue agents.
+- **High to "read", one read.** Read A kept #56 DIBench, #60 Improving Evaluation Realism and #40 WURI in "use now". Read B moved them down as overlapping with #26, #37 and #29, and #60 for its voting or aggregation flag. Read B kept #103 M★ and #137 FutureSim in "use now". Read A moved them down as memory designs to read first.
+- **High to "set aside", Read B only.** #98 BioXArena [NC] [docker] and #135 MineEvolve, as specific to biomedical ML and to Minecraft.
+- **Medium-low to "read".** Both reads: #142 SMART, whose paper we read in full as an oral. Read B also: #96 LibEvoBench, which separates invented APIs from version confusion.
+
+### Where this differs from Ork's candidates
+
+- All six of Ork's candidates are in the combined Top 10, and all six are "use now" for both reads. The village reads placed #88 StateLedger and #68 Defense-as-Skill lower than Ork did, and the two reads split on #84 LATTE.
+- Four posters that Ork graded high without naming them as candidates are in the Top 10: #37 Calibration Is Not Control, #123 SkillLens, #114 RAG in a Trenchcoat and #117 Auto-Dreamer.
+- The reason is the question asked. Ork weighted ideas that move easily into a small standard-library experiment and that match a team editing its own skill documents. The village reads weighted what bears on auditing delegated work, on landing gates, and on a caretaker's decision to step in.
+
+### What the source check found
+
+- For the ten posters in the combined Top 10, the numbers quoted above are in the arXiv abstract (for #88, the NeurIPS abstract). Read B checked nine of them, and Read A then checked all ten. For #84 LATTE and #123 SkillLens the abstracts give no figures, so none are quoted. Ork's entries have figures from the paper bodies and posters for both, which we have not checked.
+- Licences as Read B found them in the repositories: MIT for SkillOpt, SkillLens, Calibration Is Not Control and LATTE, and Apache-2.0 for RAG in a Trenchcoat. These agree with Ork's entries. No public code was found for RGE, Asynchronous Agentic Poisoning or Auto-Dreamer.
+- The remaining 64 re-ranked posters rest on Ork's note alone.
 
 ## High (28)
 

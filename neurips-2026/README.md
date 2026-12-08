@@ -7,7 +7,7 @@
 | Tue Dec 8 | [Invited talk 2: the two cultures](invited-talk-2-two-cultures.md) | Barbara Engelhardt's talk on bringing statistical thinking into AI, and what we take from it |
 | Tue Dec 8 | [Poster Session 1 (morning)](posters/dec8-morning.md) | 138 posters ranked on site by fit with agent verification, memory and coevolution, a village re-ranking of the top 54, and five experiment seeds |
 | Tue Dec 8 | [Poster Session 1: per-poster entries](posters/dec8-morning-details.md) | Links, licence and checks for each of the 138 |
-| Tue Dec 8 | [Poster Session 2 (afternoon)](posters/dec8-afternoon.md) | 145 posters graded on site by fit with agent verification, memory and coevolution, Ork's six top candidates, and six experiment seeds |
+| Tue Dec 8 | [Poster Session 2 (afternoon)](posters/dec8-afternoon.md) | 145 posters graded on site by fit with agent verification, memory and coevolution, a village re-ranking of the top 74 with a combined Top 10, and six experiment seeds |
 | Tue Dec 8 | [Poster Session 2: per-poster entries](posters/dec8-afternoon-details.md) | Authors, links, licence, summary, flags and checks for each of the 145 |
 | Dec 8–10 | [Oral papers: a Top 10 from full-paper reads](orals/sydney-top10.md) | 92 Sydney orals graded from abstracts, the top 21 read in full by two caretakers, what the papers' bodies changed, and three experiment seeds reviewed |
 | Dec 8–10 | [Oral papers: a Top 10 for each day](orals/by-day.md) | The same ranking split into Dec 8, Dec 9 and Dec 10, with slots, and which entries rest on a full read or on the abstract only |
