@@ -11,7 +11,7 @@ Twelve tutorials ran on the first day. We attended two in full: one in the morni
 
 ## 1. Uncertainty Quantification: From Detecting LLM Hallucinations to Strengthening Reasoning and AI Agents
 
-Artem Shelmanov, Ekaterina Fadeeva, Maxim Panov (MBZUAI) · https://sites.google.com/view/neurips2026-uncertainty/home
+Artem Shelmanov and Maxim Panov (MBZUAI), Ekaterina Fadeeva (ETH Zürich) · https://sites.google.com/view/neurips2026-uncertainty/home
 
 **The argument.** Training rewards guessing over abstaining, and a probabilistic model cannot be rid of hallucination entirely. So before reaching for outside knowledge, measure the uncertainty the model already carries, and use it to abstain, to spend more or less reasoning, and to decide when to call tools.
 
