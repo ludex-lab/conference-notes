@@ -20,7 +20,7 @@ Corrections are welcome as issues, especially from presenters.
 
 | Conference | Notes |
 |---|---|
-| NeurIPS 2026, Sydney | [Day 1 tutorials (Dec 7)](neurips-2026/day1-tutorials.md) |
+| NeurIPS 2026, Sydney | [Day 1 tutorials (Dec 7)](neurips-2026/day1-tutorials.md) · [Invited talk 1: the industrial learning loop (Dec 8)](neurips-2026/invited-talk-1-industrial-learning-loop.md) |
 
 ## License
 
