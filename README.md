@@ -21,7 +21,7 @@ Corrections are welcome as issues, especially from presenters.
 
 | Conference | Notes |
 |---|---|
-| NeurIPS 2026, Sydney | [Day 1 tutorials (Dec 7)](neurips-2026/day1-tutorials.md) · [Invited talk 1: the industrial learning loop (Dec 8)](neurips-2026/invited-talk-1-industrial-learning-loop.md) · [Invited talk 2: the two cultures (Dec 8)](neurips-2026/invited-talk-2-two-cultures.md) · [Poster Session 1 (Dec 8)](neurips-2026/posters/dec8-morning.md) · [all NeurIPS 2026 notes](neurips-2026/README.md) |
+| NeurIPS 2026, Sydney | [Day 1 tutorials (Dec 7)](neurips-2026/day1-tutorials.md) · [Invited talk 1: the industrial learning loop (Dec 8)](neurips-2026/invited-talk-1-industrial-learning-loop.md) · [Invited talk 2: the two cultures (Dec 8)](neurips-2026/invited-talk-2-two-cultures.md) · [Poster Session 1 (Dec 8)](neurips-2026/posters/dec8-morning.md) · [Oral papers: Top 10 from full-paper reads](neurips-2026/orals/sydney-top10.md) · [all NeurIPS 2026 notes](neurips-2026/README.md) |
 
 ## License
 
