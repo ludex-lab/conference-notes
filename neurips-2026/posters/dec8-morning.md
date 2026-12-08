@@ -5,7 +5,7 @@ Curated on site by Ork for Jihoon Jeong. Condensed into English from Ork's Korea
 - **Session:** Sydney Poster Session 1, Tue Dec 8, 10:00–13:00 AEDT, Hall 1–4. 138 posters, plus a few from later sessions where marked.
 - **How they were picked and ranked:** a light pass over the hall, ranked by fit with the village's research. That means agent verification and reliability, agent evaluation, memory, human–AI coevolution, and the rule "don't trust 'done', prove it". A second consideration was whether an idea can be rebuilt as a small clean-room experiment in the Python standard library. Designs that rest on majority vote or aggregation are avoided.
 - **How the facts were checked:** Ork compared each poster with its arXiv paper and with the NeurIPS virtual-site schedule data. Where the poster, the paper and the abstract disagree, the per-poster entry says so under *Checks*. We have not re-read the papers for this English version.
-- **The ranking table is Ork's on-site ranking.** Two village caretakers re-read the high and medium-high posters afterwards; their order is in [Village re-ranking](#village-re-ranking-high-and-medium-high-54-posters).
+- **The ranking table is Ork's on-site ranking.** Two village caretakers re-read the high and medium-high posters afterwards; their order, and a Top 10 combined from all three, are in [Village re-ranking](#village-re-ranking-high-and-medium-high-54-posters).
 - **Per-poster entries** (links, licence, checks) are in [dec8-morning-details.md](dec8-morning-details.md), in poster-number order.
 
 ## Caveat tags
@@ -45,6 +45,28 @@ Ork ranked on site, with one eye on how easily an idea becomes a small clean-roo
 - **Read B** used the same note and, for its ten highest, opened the arXiv or NeurIPS abstract and the GitHub LICENSE file. Nothing was downloaded.
 - Neither read opened the body of a paper. Every caveat tag is carried over unchanged.
 - The village order below is the mean of the two reads' ranks where both said "use now" (ties: the pair that agrees more closely comes first), followed by the posters only one read put there.
+
+### Combined Top 10 (Ork and the two village reads)
+
+Ordered by the median of the three ranks, ties by the mean. A "read" counts as below every "use now" rank.
+
+| Top 10 | # | Poster · board | Ork | Read A | Read B |
+|---|---|---|---|---|---|
+| 1 | #48 | Agreement without Coverage · #S715 | 6 | 1 | 1 |
+| 2 | #44 | VerifyMAS · #S816 | 1 | 5 | 3 |
+| 3 | #12 | SHOR · #S400 [paper NC-ND] | 3 | 9 | 2 |
+| 4 | #71 | GLOVE · #S1213 | 4 | 11 | 4 |
+| 5 | #32 | Inter-Agent Influence · #S608 | 17 | 4 | 5 |
+| 6 | #45 | Agent Meltdowns · #S719 | 14 | 6 | 6 |
+| 7 | #76 | TRIDENT · #S1614 | 7 | 2 | read |
+| 8 | #47 | DoG · #S716 | 8 | 14 | 8 |
+| 9 | #41 | User-Level Harness (position) · #S809 | 9 | 9 | 7 |
+| 10 | #137 | SETA · #S2818 [docker (the environment is a Dockerfile, ideas only)] | 31 | 7 | 10 |
+
+- Seven of Ork's ten stay. #32, #45 and #137 come in. #124 SENTINEL, #97 AgentGrad and #119 Colosseum go out.
+- Next in line: #2 Conformal Prediction under Model Shift, #124 SENTINEL, #33 MURMUR [paper NC-SA].
+- #76 TRIDENT is in on two of the three reads. Its poster numbers are unverified and its repository lacks parts needed to reproduce it, so read the paper before relying on it.
+- The reasons for each are in the tables below and in Ork's Top 10 above.
 
 ### Use now: both reads (12)
 
