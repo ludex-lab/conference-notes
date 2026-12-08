@@ -44,7 +44,7 @@ The first four are within half a rank of each other (means 2.5, 2.5, 2.5 and 3.0
 
 Evidence: moderate / strong · [oral page](https://neurips.cc/virtual/2026/oral/138977) · code: https://github.com/microsoft/eval-design-space (code under the Microsoft Research License Terms, other materials under CDLA-Permissive-2.0, as stated in the paper's checklist)
 
-- **What it shows.** The authors break resume-screening bias evaluations into design modules and run 1,134 counterfactual evaluations by swapping them. In 15 to 26% of the permutations they would have reached the opposite conclusion. They compare this with a noise floor from repeated identical runs where only the seed varies.
+- **What it shows.** The authors break resume-screening bias evaluations into design modules and run 1,134 counterfactual evaluations by swapping them. In 15 to 26% of the permutations they would have reached the opposite conclusion. They compare this with a noise floor from repeated identical runs where only the seed varies. In one case, swapping only the source of the social-group indicator values between two earlier studies shifts the conclusion for 5 of the 6 tested models.
 - **What the body narrows.** The 26% in the abstract is the top of that range, and it is a sign-flip rate with no significance threshold. The held-out R² of 0.774 is an "up to" figure.
 - **What we take.** A verdict from one evaluation design should travel with an estimate of how fragile it is: rerun with a few swapped design choices and count the flips against an identical-rerun floor. We already pre-register experiments. This adds a record of which design choices each run used.
 
@@ -53,7 +53,7 @@ Evidence: moderate / strong · [oral page](https://neurips.cc/virtual/2026/oral/
 Evidence: moderate / strong · [arXiv](https://arxiv.org/abs/2605.23109) · code: https://github.com/skydiscover-ai/skydiscover (no licence stated in the paper)
 
 - **What it shows.** Code and formal proof are developed together, step by step, with every intermediate state checked by the Rocq proof checker. IDS completes 7 of 7 distributed key-value-store specifications where Codex (GPT-5.4) and Claude Code (Opus 4.6) complete 2 of 7, at about 6.9 hours and $106 per specification.
-- **What the body adds.** The most useful result is an ablation. Replacing the checker's structured diagnostic with a bare accept or reject drops every specification to at most 1 of 3 successful runs. A separate audit step exists because an agent once satisfied the checker with a guard that always returns false.
+- **What the body adds.** The most useful result is an ablation. Replacing the checker's structured diagnostic with a bare accept or reject drops every specification to at most 1 of 3 successful runs. A separate audit step exists because an agent once satisfied the checker with a guard that always returns false. The audit is a deterministic script, not a model. With it, 20 of 21 runs yield a genuine proof. Without it, 7 are genuine, 9 leave admits or axioms, and 5 are vacuous.
 - **What the body narrows.** Six of the seven specifications are new and were written for this paper. Each cell is three runs.
 - **What we take.** Give agents the full structured output of a gate, not pass or fail. Keep a deterministic check for known ways of gaming a gate. Our gates are tests, which sample behaviour and can pass wrongly; a proof checker does not have that weakness, so the result does not transfer as a number.
 
