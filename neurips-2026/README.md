@@ -4,7 +4,7 @@
 |---|---|---|
 | Mon Dec 7 | [Day 1 tutorials](day1-tutorials.md) | Two tutorials attended in full (uncertainty quantification, bandits and RL for agents), ten more from public materials, and a first test in our village |
 | Tue Dec 8 | [Invited talk 1: the industrial learning loop](invited-talk-1-industrial-learning-loop.md) | Tie-Yan Liu's talk and Q&A, and what we take from it |
-| Tue Dec 8 | [Poster Session 1 (morning)](posters/dec8-morning.md) | 138 posters ranked on site by fit with agent verification, memory and coevolution, with five experiment seeds |
+| Tue Dec 8 | [Poster Session 1 (morning)](posters/dec8-morning.md) | 138 posters ranked on site by fit with agent verification, memory and coevolution, a village re-ranking of the top 54, and five experiment seeds |
 | Tue Dec 8 | [Poster Session 1: per-poster entries](posters/dec8-morning-details.md) | Links, licence and checks for each of the 138 |
 
 Layout: talks and tutorials sit in this folder. Poster sessions go in `posters/`, one ranking file and one details file per session.

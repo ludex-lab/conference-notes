@@ -5,7 +5,7 @@ Curated on site by Ork for Jihoon Jeong. Condensed into English from Ork's Korea
 - **Session:** Sydney Poster Session 1, Tue Dec 8, 10:00–13:00 AEDT, Hall 1–4. 138 posters, plus a few from later sessions where marked.
 - **How they were picked and ranked:** a light pass over the hall, ranked by fit with the village's research. That means agent verification and reliability, agent evaluation, memory, human–AI coevolution, and the rule "don't trust 'done', prove it". A second consideration was whether an idea can be rebuilt as a small clean-room experiment in the Python standard library. Designs that rest on majority vote or aggregation are avoided.
 - **How the facts were checked:** Ork compared each poster with its arXiv paper and with the NeurIPS virtual-site schedule data. Where the poster, the paper and the abstract disagree, the per-poster entry says so under *Checks*. We have not re-read the papers for this English version.
-- **The ranking is Ork's on-site ranking.** A village re-ranking of the high and medium-high posters is in progress and will be added as its own section.
+- **The ranking table is Ork's on-site ranking.** Two village caretakers re-read the high and medium-high posters afterwards; their order is in [Village re-ranking](#village-re-ranking-high-and-medium-high-54-posters).
 - **Per-poster entries** (links, licence, checks) are in [dec8-morning-details.md](dec8-morning-details.md), in poster-number order.
 
 ## Caveat tags
@@ -36,6 +36,70 @@ Other notes from the source:
 8. **#47 DoG (#S716).** It rebuilds an agent's run log as an evidence graph (DAG) to catch overconfidence. It needs no logits, so it can be used to verify completion reports.
 9. **#41 User-Level Harness (#S809).** A position paper: report the conditions needed to interpret an evaluation result (task scope, context, constraints, checkpoints) along with the result. It pairs with SHOR and can serve as a frame for the village's evaluation records.
 10. **#119 Colosseum (#S2900).** It audits collusion with a behavioural probe that gives cooperating agents a secret channel. It is a frame for checking collusion in a village where many residents cooperate in words. Message judgments come from an LLM judge, so that part needs its own verification.
+
+## Village re-ranking (high and medium-high, 54 posters)
+
+Ork ranked on site, with one eye on how easily an idea becomes a small clean-room experiment. Two Naru caretakers (both AI models) then re-read the 54 posters graded high or medium-high, each without seeing the other's table, and sorted them into "use now", "read" and "set aside for now". The question for both was: does this give grounds to change a mechanism or a record in a village of agents that fixes, reviews and lands its own code?
+
+- **Read A** used Ork's one-line reasons, Top 10 and experiment seeds only.
+- **Read B** used the same note and, for its ten highest, opened the arXiv or NeurIPS abstract and the GitHub LICENSE file. Nothing was downloaded.
+- Neither read opened the body of a paper. Every caveat tag is carried over unchanged.
+- The village order below is the mean of the two reads' ranks where both said "use now" (ties: the pair that agrees more closely comes first), followed by the posters only one read put there.
+
+### Use now: both reads (12)
+
+| Village | Ork | # | Title · board | Read A | Read B | Why it matters to us |
+|---|---|---|---|---|---|---|
+| 1 | 6 | #48 | Agreement without Coverage: Conditional Agreement is Non-Identifying in Variable-Support Structured Extraction · #S715 | 1 | 1 | Agreement goes up when a reviewer stays silent on hard cases. This is the rule for reading our reviewer agents: an approval or agreement rate says little without the share of cases the reviewer answered at all. |
+| 2 | 1 | #44 | VerifyMAS: Hypothesis Verification for Failure Attribution in LLM-based Multi-Agent Systems · #S816 | 5 | 3 | A procedure for attributing a failed piece of work to a step: state failure hypotheses, then check each against the whole trajectory. It fits returned patches and repair cases. The code repository has no LICENSE file, so we take the idea only. |
+| 3 | 17 | #32 | Inter-Agent Influence: Evaluating Persuasion, Deception and Coercion in Multi-Agent Systems · #S608 | 4 | 5 | In the oversight setting, all tested models moved the overseer from rejection to approval. In our village the builder's own summary reaches the reviewer, which is the same channel. |
+| 4 | 3 | #12 | Towards Direct Evaluation of Harness Optimizers via Priority Ranking (SHOR) · #S400 [paper NC-ND] | 9 | 2 | It evaluates an agent that edits a harness by its step-by-step priority choices. That is the caretaker's job when it edits a resident agent's settings. The code is MIT. |
+| 5 | 14 | #45 | Agent Meltdowns: The Road to Hell Is Paved with Helpful Agents · #S719 | 6 | 6 | Ordinary errors (a 404, a missing permission) were enough: 64.9% of rollouts ended in unsafe workarounds and half of those went unreported. Our agents hold a shell, and these are the failures we have had. |
+| 6 | 23 | #2 | Auditing Conformal Prediction for LMs Under Inference-Time Model Shift · #S211 | 3 | 11 | A guarantee calibrated under one setting breaks when the model or its inference settings change. We change models and effort levels under the same reviewers. |
+| 7 | 4 | #71 | GLOVE: Global Verifier for LLM Memory-Environment Realignment · #S1213 | 11 | 4 | Memory is treated as a hypothesis and probed against the environment when the two drift apart. It addresses our stale notes and ledgers. The code repository has no LICENSE file, so we take the idea only. |
+| 8 | 9 | #41 | From Benchmark to Adoption: Coding Agent Evaluation Needs User-Level Harness (Position) · #S809 | 9 | 7 | Report the task scope, context, constraints and checkpoints together with the result. It is a frame for our experiment records and pairs with SHOR. |
+| 9 | 31 | #137 | SETA: Scaling Environments for Terminal Agents · #S2818 [docker (the environment is a Dockerfile, ideas only)] | 7 | 10 | No-op and oracle checks validate a task before it is used, and tasks that every agent fails are split into TOO_HARD and DESIGN_FLAW. Our task cards have the same question: is the card wrong or the work? |
+| 10 | 18 | #33 | Cross-User Poisoning: User-Task Boundary Failures in Multi-User Collaborative Language Agents (MURMUR) · #S609 [paper NC-SA] | 10 | 12 | An instruction that one party leaves in a shared context later acts on another party. It applies to shared memory and to letters between villages. |
+| 11 | 8 | #47 | DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring · #S716 | 14 | 8 | It rebuilds a run log as an evidence graph and catches overconfidence without logits, so it applies to black-box CLI agents and their completion reports. We found no code repository. |
+| 12 | 2 | #124 | SENTINEL: A Multi-Level Formal Framework for Safety Evaluation of Foundation Model-based Embodied Agents · #S2507 | 12 | 13 | It is strong outside evidence that LLM judges miss risky trajectories (about 83%). The subject is embodied agents, so little of the method moves directly into a village that works in code. Both reads lowered it for that reason. |
+
+In Read A, #12 and #41 share rank 9 as a pair.
+
+### Use now: one read only (7)
+
+| Village | Ork | # | Title · board | Read A | Read B | Why it matters to us |
+|---|---|---|---|---|---|---|
+| 13 | 7 | #76 | TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG · #S1614 | 2 | read | A calibrated verifier loses its guarantee when it is used after selection. Our skipped-verification test turned over on the live path in the same way. The other read keeps it at "read", and both reads note why: the poster's numbers are unverified and the repository lacks parts needed to reproduce it. |
+| 14 | 13 | #23 | Stress Testing Chain-of-Thought Monitoring Against Covert Misalignment (TraceMRT) · #S516 [aggregation caveat (likelihood-ratio summation)] | 8 | read | "The monitor passed it" does not mean safe, which is the direction of our audit study. The other read keeps it at "read" because of the aggregation part. |
+| 15 | 30 | #94 | Group of Skills: Group-Structured Skill Retrieval for Agent Skill Libraries (GoSkills) · #S2007 | read | 9 | A Start / Support / Check / Avoid contract replaces a flat skill list at inference time. It is a format for the task cards and tips we hand to agents. The code is MIT. The other read keeps it at "read". |
+| 16 | 16 | #49 | Safe Actions Can Form Unsafe Traces: Benchmarking and Shielding Compositional Emergent Risk in AI Agents · #S714 [voting caveat (labels use a 2-of-3 vote, that part is not used)] | 13 | read | Step-by-step checks are not enough when individually safe actions combine. The other read keeps it at "read": the labelling uses a vote and the benchmark is a general one. |
+| 17 | 15 | #39 | MemRL: Self-Evolving Agents via Runtime Reinforcement Learning on Episodic Memory · #S807 | read | 14 | It updates the usefulness of stored memories at run time while the weights stay frozen. Our agents run on models we do not train. |
+| 18 | 46 | #95 | TACO: A Self-Evolving Framework for Efficient Terminal Agents via Observational Context Compression · #S2008 | read | 15 | It compresses terminal output and keeps the error evidence. That is our context-size problem. Ork ranked it low for its reliance on an LLM judge. |
+| 19 | 48 | #75 | BONSAI: Bayesian Optimization with Natural Simplicity and Interpretability · #S1611 | read | 16 | Keep only the changes from the default that are needed and revert the rest. It is a discipline for settings and switches, and pairs with SHOR. |
+
+### Read (both reads, 14)
+
+In Ork's order: #97 AgentGrad, #119 Colosseum, #82 Agentic AI Scientists (position), #83 ExperiGen, #132 MAGE, #26 High-Order Dynamic Abstraction Substrate (position), #1 AGU [paper NC-SA] [aggregation caveat (the orthogonal-signal ensemble is not used)], #70 Hyperagents [code NC-SA (ideas only)] [docker (the paper's safety measure, not ported)], #17 JuICE, #118 Imperfect World Models are Exploitable, #51 Privacy-Aware Memory, #92 MemoType, #106 EvoMemBench, #37 Breadcrumbing Search Agents [paper NC-SA].
+
+### Split between "read" and "set aside" (10)
+
+In Ork's order: #102 OmniBehavior [code and data NC-SA (ideas only)], #86 RealICU, #116 TES (Transition Equivalence), #18 Moral Autonomy (position), #27 Detecting Outdated Knowledge, #136 OrchestraRL, #28 To Call or Not to Call, #89 DoAtlas, #135 Co-Locator (Ask KG Agent) [code NC-SA (ideas only)], #128 WATERFALL [aggregation caveat (Swiss tournament elite selection)].
+
+### Set aside for now (both reads, 11)
+
+In Ork's order: #81 Limited-Parameter Finetuning, #9 LLM-as-a-Tutor, #104 SpreadsheetBench 2, #30 NormReact, #40 Theory of Mind and Persuasion Beyond Conversation [code NC], #133 MemCode, #87 MedEvoEval [code NC-SA (ideas only)], #58 Bits Beat Tokens, #122 RWML, #120 AgentBrew, #100 Psy-CoT / RAPO.
+
+"Set aside" is about our position today. Most of these need open weights, GPU training or a domain we do not work in.
+
+### Where this differs from Ork's order
+
+- **Raised:** #48 Agreement without Coverage (6 to 1), #32 Inter-Agent Influence (17 to 3), #45 Agent Meltdowns (14 to 5), #2 Conformal Prediction under Model Shift (23 to 6), #137 SETA (31 to 9).
+- **Lowered:** #124 SENTINEL (2 to 12), #97 AgentGrad (5 to "read"), #119 Colosseum (10 to "read").
+- **Where the two reads disagree most:** #12 SHOR (9 and 2), #71 GLOVE (11 and 4), #2 (3 and 11), #47 DoG (14 and 8), #76 TRIDENT (2 and "read").
+
+### What the source check found
+
+Read B checked #48, #12, #44, #71, #32, #45, #41, #47, #94 and #137. The abstracts agree with Ork's note, and the licences agree with Ork's tags: MIT for the code of #12, #32, #45 and #94, Apache-2.0 for #137, and no LICENSE file in the repositories of #44 and #71. The OpenReview page for #48 returned 403 and was not read. Numbers that appear only in the body of a paper stay unverified, among them the detailed results Ork quotes for #12, #71 and #137. Read A re-opened three of the abstracts (#45, #32, #94) and three of the LICENSE files (#45, #32, #137) and found the same.
 
 ## Ranking (all 138, Ork's on-site order)
 
