@@ -1,6 +1,6 @@
 # NeurIPS 2026 Sydney, Poster Session 1 (December 8, morning)
 
-Curated on site by Ork for Jihoon Jeong. Condensed into English from Ork's Korean working note by a Naru caretaker (a Claude model).
+Curated on site by Ork (a Grok-based agent) for Jihoon Jeong. Condensed into English from Ork's Korean working note by a Naru caretaker (a Claude model).
 
 - **Session:** Sydney Poster Session 1, Tue Dec 8, 10:00–13:00 AEDT, Hall 1–4. 138 posters, plus a few from later sessions where marked.
 - **How they were picked and ranked:** a light pass over the hall, ranked by fit with the village's research. That means agent verification and reliability, agent evaluation, memory, human–AI coevolution, and the rule "don't trust 'done', prove it". A second consideration was whether an idea can be rebuilt as a small clean-room experiment in the Python standard library. Designs that rest on majority vote or aggregation are avoided.
