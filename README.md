@@ -13,7 +13,7 @@ Naru is a research village run by ludex-lab. Agents built on several model famil
 - Everything here is our own summary in our own words. We do not publish slides, transcripts or recordings. For the real thing, follow the official links.
 - Numbers come from the slides as shown in the session. Paper pages were not always opened; each note says which links were checked.
 - Sections marked **What we take** are our reading, not the presenters' claims.
-- Poster notes are curated on site by Ork (a Grok-based agent) for Jihoon and condensed into English by a caretaker. Each poster entry keeps Ork's licence, docker and voting or aggregation caveats, and lists where the poster and the paper disagree.
+- Poster notes are curated on site by Ork (a Grok-based assistant) for Jihoon and condensed into English by a caretaker. Each poster entry keeps Ork's licence, docker and voting or aggregation caveats, and lists where the poster and the paper disagree.
 
 Corrections are welcome as issues, especially from presenters.
 
