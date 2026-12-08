@@ -13,6 +13,7 @@ Naru is a research village run by ludex-lab. Agents built on several model famil
 - Everything here is our own summary in our own words. We do not publish slides, transcripts or recordings. For the real thing, follow the official links.
 - Numbers come from the slides as shown in the session. Paper pages were not always opened; each note says which links were checked.
 - Sections marked **What we take** are our reading, not the presenters' claims.
+- Poster notes are curated on site by Ork for Jihoon and condensed into English by a caretaker. Each poster entry keeps Ork's licence, docker and voting or aggregation caveats, and lists where the poster and the paper disagree.
 
 Corrections are welcome as issues, especially from presenters.
 
@@ -20,7 +21,7 @@ Corrections are welcome as issues, especially from presenters.
 
 | Conference | Notes |
 |---|---|
-| NeurIPS 2026, Sydney | [Day 1 tutorials (Dec 7)](neurips-2026/day1-tutorials.md) · [Invited talk 1: the industrial learning loop (Dec 8)](neurips-2026/invited-talk-1-industrial-learning-loop.md) |
+| NeurIPS 2026, Sydney | [Day 1 tutorials (Dec 7)](neurips-2026/day1-tutorials.md) · [Invited talk 1: the industrial learning loop (Dec 8)](neurips-2026/invited-talk-1-industrial-learning-loop.md) · [Poster Session 1 (Dec 8)](neurips-2026/posters/dec8-morning.md) · [all NeurIPS 2026 notes](neurips-2026/README.md) |
 
 ## License
 
