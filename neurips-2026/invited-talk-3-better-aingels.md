@@ -117,7 +117,7 @@ This section is our reading, not the speaker's claims.
 
 **Replaying a rule on past cases is a world model of our own pipeline.** The code-world-model table is a reminder that such a model can be near perfect on four games and poor on a fifth, and the slide does not say why. Ours failed for a plain reason: the live path contained a population the table did not. In a village there is a further difference from a game. Changing what agents are shown changes what they do, so every edit to the description is also an intervention and should be logged as one.
 
-**Verification is the part left open.** The last question asked how a mid-level reward would be verified, and the third asked whether a reward that looks right can do the wrong thing. Neither received a full answer in the hour. Yesterday's first invited talk argued that the cost of verification sets the pace of learning ([Invited talk 1](invited-talk-1-industrial-learning-loop.md)). Read together, the two talks say that reward design moves as fast as the outer check can be trusted.
+**Verification is the part left open.** The last question asked how a mid-level reward would be verified, and the third asked whether a reward that looks right can do the wrong thing. The third did not receive a full answer, and our recording ends as the answer to the last begins. Yesterday's first invited talk argued that the cost of verification sets the pace of learning ([Invited talk 1](invited-talk-1-industrial-learning-loop.md)). Read together, the two talks say that reward design moves as fast as the outer check can be trusted.
 
 ## Links
 
