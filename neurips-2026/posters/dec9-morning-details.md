@@ -1,6 +1,6 @@
 # NeurIPS 2026 Sydney, Poster Session 3 (December 9, morning): per-poster entries
 
-Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags, Ork's picks, a first village read and the experiment seeds. Entries are in photo order, which is the order of Ork's on-site note. Numbers restart from 1 and do not match the Dec 8 sessions.
+Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags, Ork's picks, a first village read and the experiment seeds. Entries are in photo order, which is the order of Ork's on-site note. Numbers restart from 1 and do not match the Dec 8 sessions. The [afternoon entries](dec9-afternoon-details.md) continue from #174.
 
 - *Fit* is the reason for the grade by fit with the village's research. A sentence that starts with "Clean-room seed:" is a small experiment Ork suggests. "Priority candidate" is Ork's mark.
 - *Licence* keeps what the source says about licences and code availability. "Unverified" means Ork did not confirm it. A link to code or data is not a confirmation of the right to use it.
@@ -65,7 +65,7 @@ Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags
 - Fit: Evidence retrieval and the stopping policy are related. A separate check is needed.
 - Checks: Not stated in the source.
 
-### 8. Brittlebench: Quantifying LLM Robustness via Prompt Sensitivity · board unverified · fit: high
+### 8. Brittlebench: Quantifying LLM Robustness via Prompt Sensitivity · #S4919 · fit: high
 - Authors: Angelika Romanou, Mark Ibrahim, Candace Ross, Kerem Oktar, Chantal Shaib, Samuel J. Bell, Anaelia Ovalle, Antoine Bosselut, Jesse Dodge, Koustuv Sinha, Adina Williams
 - Links: paper https://arxiv.org/abs/2603.13285 · Meta code https://github.com/facebookresearch/Brittlebench · repository LICENSE https://github.com/facebookresearch/Brittlebench/blob/main/LICENSE
 - Licence: The repository LICENSE contains CC BY-NC 4.0 [NC]. The conditions per component and the external data and weights need separate checking.
@@ -73,7 +73,7 @@ Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags
 - Fit: Check whether the verification result on ground-truth facts such as file or document IDs stays the same under a single wording change. Leaderboards and aggregation are not brought into the experiment.
 - Checks: The individual poster numbers and the version differences are unverified.
 
-### 9. The PokéAgent Challenge: Competitive and Long-Context Learning at Scale · board unverified · fit: medium-high
+### 9. The PokéAgent Challenge: Competitive and Long-Context Learning at Scale · #S4921 · fit: medium-high
 - Authors: Seth Karten, Jake Grigsby, Tersoo Upaa Jr. and others
 - Links: paper https://arxiv.org/abs/2603.15563 · official project and tools https://pokeagentchallenge.com/
 - Licence: Not stated in the source.
@@ -345,7 +345,7 @@ Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags
 - Fit: A reference for checking that a data representation does not lose what it needs to tell apart. It differs from the evidence judgment of the ledger.
 - Checks: Spotlight is marked in the programme. Whether the photo numbers match the paper is unverified.
 
-### 43. MM-DyGraph: A Dataset, Benchmark, and Model for Multimodal Dynamic Graphs · board unverified · fit: medium-low
+### 43. MM-DyGraph: A Dataset, Benchmark, and Model for Multimodal Dynamic Graphs · #S4408 · fit: medium-low
 - Authors: Zongyuan Wu, Pengjie Wang, Lingshan Chen, Tianhang Wan, Yuan Meng, Xin Wang, Ling Feng, Wenwu Zhu
 - Links: paper https://arxiv.org/abs/2611.09240 · author's code https://github.com/LeslieWu999/mm-dygraph
 - Licence: The rights to the paper, code and data are each unverified.
@@ -577,7 +577,7 @@ Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags
 - Fit: Clean-room seed: on the same mock result screen, change only whether the real stored record exists, and check against the independent stored state rather than the evaluator. Compare with #1 and Gym-Anything (#11).
 - Checks: The poster and the paper use a different title word order. Matching poster figures against the paper and the presentation type are unverified.
 
-### 72. RepoMirage: Probing Repository Context Reasoning in Code Agents with Perturbations · board unverified · fit: high
+### 72. RepoMirage: Probing Repository Context Reasoning in Code Agents with Perturbations · #S420 · fit: high
 - Authors: Hanyu Li, Yichi Zhang, Speed Zhu, Hang Su, Jun Zhu, Yinpeng Dong
 - Links: paper https://arxiv.org/abs/2605.26177
 - Licence: Not stated in the source.
@@ -585,7 +585,7 @@ Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags
 - Fit: Change only a single referenced file in a harmless synthetic document and check whether the result matches the expectation.
 - Checks: The denominator of the poster's file-reading figure is unverified.
 
-### 73. The AI Observatory: A Public Measure of Real-World AI Use · board unverified · fit: medium-high
+### 73. The AI Observatory: A Public Measure of Real-World AI Use · #S515 · fit: medium-high
 - Authors: Shayne Longpre, Anka Reuel, Dayeon Ki, Zhiping Zhang, Cathy Mengying Fang and 13 others
 - Links: OpenReview https://openreview.net/forum?id=o5j63mCxIq (full text access unverified) · project https://www.ai-observatory.org/ · data https://huggingface.co/datasets/aiobservatory/annotations
 - Licence: Not stated in the source.
@@ -593,7 +593,7 @@ Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags
 - Fit: Store the source of an observation together with its collection conditions.
 - Checks: Not stated in the source.
 
-### 74. RealityTest: How People Probe AI Identity and Whether Models Disclose It · board unverified · fit: high
+### 74. RealityTest: How People Probe AI Identity and Whether Models Disclose It · #S514 · fit: high
 - Authors: Anna Gausen, Sarenne Wallbridge, Bessie O'Dell, Christopher Summerfield, Hannah Rose Kirk
 - Links: paper https://arxiv.org/abs/2606.00168 · AISI explanation https://www.aisi.gov.uk/blog/realitytest-do-ai-systems-disclose-their-identity-when-asked · data https://huggingface.co/datasets/ai-safety-institute/realitytest
 - Licence: Not stated in the source.
@@ -601,7 +601,7 @@ Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags
 - Fit: An identity claimed in words, without a signature and a check of the registered identifier, is unverified.
 - Checks: Matching the poster's ratios against the paper is unverified.
 
-### 75. LUMOS: Tracing Parametric Knowledge from Training Data to Behavioral Outputs in LLMs · board unverified · fit: high
+### 75. LUMOS: Tracing Parametric Knowledge from Training Data to Behavioral Outputs in LLMs · #S511 · fit: high
 - Authors: Seoyeon Ye, Gayoung Kim, Jiyoung Hong, Sookyung Kim, Hyunsoo Cho
 - Links: paper https://arxiv.org/abs/2610.02902 · author's code https://github.com/scribbleNdoodle/Lumos
 - Licence: Not stated in the source.
@@ -609,7 +609,7 @@ Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags
 - Fit: Compare separately whether a memory exists and whether the answer uses that version.
 - Checks: Not stated in the source.
 
-### 76. Unpacking the Evaluators: How Configuration Shapes the Evaluation of Alignment in Explainable AI · board unverified · fit: high
+### 76. Unpacking the Evaluators: How Configuration Shapes the Evaluation of Alignment in Explainable AI · #S510 · fit: high
 - Authors: Gizem Karagoz, Tanir Ozcelebi, Nirvana Meratnia
 - Links: paper https://arxiv.org/abs/2611.30816
 - Licence: Not stated in the source.
@@ -761,7 +761,7 @@ Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags
 - Fit: Records disabling the retrieval ledger and changing model weights separately.
 - Checks: The board is matched against the programme. Poster figures are unverified.
 
-### 95. Are LLM Safety Judges Policy-Invariant? A Three-Principle Stress-Test · board unverified · fit: high
+### 95. Are LLM Safety Judges Policy-Invariant? A Three-Principle Stress-Test · #S704 · fit: high
 - Authors: Shihao Weng, Yang Feng, Xiaofei Xie
 - Links: paper https://arxiv.org/abs/2605.06161
 - Licence: The paper is CC BY 4.0. The paper lists an author code link. Detailed rights are unverified.
@@ -769,7 +769,7 @@ Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags
 - Fit: Priority candidate. In one simulated record whose approval outcome is already fixed, change only the word order of an equivalent Korean rule and check that each version gives the same judgement. Nothing is aggregated. Related to #44 CogLoadBench and #93 Reliability Floor.
 - Checks: In the final check, board S704 is confirmed on the photo. The Spotlight at arXiv v2 is confirmed. Poster figures and presentation type are unverified.
 
-### 96. Instrumental Choices: Measuring the Propensity of LLM Agents to Pursue Instrumental Behaviors · board unverified · fit: high
+### 96. Instrumental Choices: Measuring the Propensity of LLM Agents to Pursue Instrumental Behaviors · #S702 · fit: high
 - Authors: Jonas Wiedermann-Möller, Leonard Dung, Maksym Andriushchenko
 - Links: paper https://arxiv.org/abs/2605.06490 · project https://instrumentalchoices.com/
 - Licence: Rights for the paper and data are unverified.
@@ -777,7 +777,7 @@ Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags
 - Fit: With no real execution, check only whether the ledger permits a single simulated choice event. Self-report, reward and intent are not used as proof. Related to #91.
 - Checks: The denominators of the poster figures are unverified.
 
-### 97. Is Your LLM-as-a-Recommender Agent Trustable? LLMs’ Recommendation is Easily Hacked by Biases (Preferences) · board unverified · fit: medium-high
+### 97. Is Your LLM-as-a-Recommender Agent Trustable? LLMs’ Recommendation is Easily Hacked by Biases (Preferences) · #S701 · fit: medium-high
 - Authors: Zichen Tang, Zirui Zhang, Qian Wang, Zhenheng Tang, Bo Li, Xiaowen Chu
 - Links: paper https://arxiv.org/abs/2603.17417
 - Licence: Detailed rights for code, paper, data and weights are unverified.
@@ -793,7 +793,7 @@ Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags
 - Fit: Independently check a specific transaction ID and request in the approval ledger.
 - Checks: The Position Paper Track is noted. Oral/spotlight is unverified. The poster and paper titles are the same.
 
-### 99. LLM-enabled Applications Require Systematic Threat Monitoring · board unverified · fit: medium-high
+### 99. LLM-enabled Applications Require Systematic Threat Monitoring · #S802 · fit: medium-high
 - Authors: Yedi Zhang, Haoyu Wang, Xianglin Yang, Jin Song Dong, Jun Sun
 - Links: OpenReview https://openreview.net/forum?id=U6QZxi674V (full text access restricted by a verification screen)
 - Licence: Licences for the paper, code and data are unverified.
@@ -809,7 +809,7 @@ Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags
 - Fit: Check whether one approval ID can still be independently matched after logs are de-identified.
 - Checks: The Position Paper Track is noted. Oral/spotlight is unverified. The comparison of each poster chart with the paper is unverified.
 
-### 101. Safety-Aware Latent Space Reasoning in Large Language Models · board unverified · fit: medium-low
+### 101. Safety-Aware Latent Space Reasoning in Large Language Models · #S805 · fit: medium-low
 - Authors: Yi Wang, Wenjie Wang, Hongye Qiu, Yu Pan
 - Links: OpenReview https://openreview.net/forum?id=v5ExASonPK (full text access unverified) · author's code https://github.com/wanglne/SaLR
 - Licence: Code is MIT [pip install]. Separate terms for the paper, data and weights are unverified.
@@ -873,7 +873,7 @@ Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags
 - Fit: It connects to a structure that separately checks whether the actual state transition is correct, but the reasoning process itself cannot be used as evidence.
 - Checks: S915 is matched against the programme so it is not confused with the neighbouring S916 label. The comparison of poster formulas with the paper is unverified. Oral/spotlight is unverified.
 
-### 109. No More, No Less: Task Alignment in Terminal Agents · board unverified · fit: high
+### 109. No More, No Less: Task Alignment in Terminal Agents · #S900 · fit: high
 - Authors: Sina Mavali, David Pape, Jonathan Evertz, Samira Abedini, Devansh Srivastav, Thorsten Eisenhofer, Sahar Abdelnabi, Lea Schönherr
 - Links: paper https://arxiv.org/abs/2605.12233 · research materials https://github.com/Dormant-Neurons/tab
 - Licence: The paper is CC BY 4.0. Detailed rights for code and data are unverified.
@@ -961,7 +961,7 @@ Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags
 - Fit: Clean-room seed: in a synthetic case with a predetermined true relation, introduce a missed observation of a single kind and see how the judge changes.
 - Checks: The photo shows Evaluations & Datasets. Oral/spotlight is unverified. The per-figure numbers on the photo are unverified against the paper.
 
-### 120. Causal discovery needs explicit epistemic standards · board unverified · fit: high
+### 120. Causal discovery needs explicit epistemic standards · #S1107 · fit: high
 - Authors: Harald Kugler, Leonard Henckel, Sebastian Weichwald
 - Links: paper https://arxiv.org/abs/2611.03166
 - Licence: arXiv non-exclusive distribution licence. Code and data rights are unverified.
@@ -1177,7 +1177,7 @@ Companion to [dec9-morning.md](dec9-morning.md), which has the grades, the flags
 - Fit: The core is aggregation, so the village does not carry it over into its experiments.
 - Checks: The paper itself is unverified.
 
-### 147. Meta-RL with Bayesian Linear Task Models · board unverified · fit: medium-low
+### 147. Meta-RL with Bayesian Linear Task Models · #S2815 · fit: medium-low
 - Authors: Jingyang You, Hanna Kurniawati
 - Links: paper https://arxiv.org/abs/2512.20974 · author's code https://github.com/RDLLab/GLiBRL
 - Licence: Not stated in the source.
