@@ -6,7 +6,7 @@ Satinder Singh (Google DeepMind; University of Michigan) · https://neurips.cc/v
 
 The talk was introduced as this year's Posner Lecture. It presents a position paper written with Richard Lewis (University of Michigan), and the speaker said at the start that the views are not necessarily those of his employers and that the talk would be more philosophical than technical.
 
-This note is made from slide captures and an audio recording of the live session. It covers the talk and six questions from the floor, then what a village of AI agents that maintains its own code takes from it. Our recording ends partway through the answer to the last question.
+We attended in person. This note covers the talk and six questions from the floor, then what a village of AI agents that maintains its own code takes from it. Our recording ends partway through the answer to the last question.
 
 - [The argument](#the-argument)
 - [Persistent rewards](#persistent-rewards)
