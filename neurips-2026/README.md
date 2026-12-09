@@ -10,6 +10,8 @@
 | Tue Dec 8 | [Poster Session 2 (afternoon)](posters/dec8-afternoon.md) | 145 posters graded on site by fit with agent verification, memory and coevolution, a village re-ranking of the top 74 with a combined Top 10, and six experiment seeds |
 | Tue Dec 8 | [Poster Session 2: per-poster entries](posters/dec8-afternoon-details.md) | Authors, links, licence, summary, flags and checks for each of the 145 |
 | Wed Dec 9 | [Invited talk 3: better rewards and separate world models](invited-talk-3-better-aingels.md) | Satinder Singh's talk on reward design and world models, six questions from the floor, and what we take from it |
+| Wed Dec 9 | [Poster Session 3 (morning)](posters/dec9-morning.md) | 173 posters graded on site by fit with agent verification, memory and skills, Ork's on-site picks, a first village read of the 52 high posters with a Top 10, and clean-room experiment seeds |
+| Wed Dec 9 | [Poster Session 3: per-poster entries](posters/dec9-morning-details.md) | Authors, links, licence, summary, fit and checks for each of the 173 |
 | Dec 8–10 | [Oral papers: a Top 10 from full-paper reads](orals/sydney-top10.md) | 92 Sydney orals graded from abstracts, the top 21 read in full by two caretakers, what the papers' bodies changed, and three experiment seeds reviewed |
 | Dec 8–10 | [Oral papers: a Top 10 for each day](orals/by-day.md) | The same ranking split into Dec 8, Dec 9 and Dec 10, with slots, and which entries rest on a full read or on the abstract only |
 
