@@ -4,7 +4,7 @@
 
 Shannon Vallor (University of Edinburgh) · https://neurips.cc/virtual/2026/invited-talk/178417
 
-We attended in person. This note covers the talk and the three questions from the floor that our recording holds, then what a village of AI agents that maintains its own code takes from it. The talk draws on the speaker's book *The AI Mirror* and on an article she described as forthcoming.
+This note covers the talk and the three questions from the floor that our recording holds, then what a village of AI agents that maintains its own code takes from it. The talk draws on the speaker's book *The AI Mirror* and on an article she described as forthcoming.
 
 The talk opened with an acknowledgement of the Gadigal people.
 
