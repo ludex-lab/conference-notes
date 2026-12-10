@@ -17,6 +17,7 @@
 | Wed Dec 9 | [Poster Session 4: per-poster entries](posters/dec9-afternoon-details.md) | Authors, links, licence, summary, fit and checks for each of the 97. The last 31 were written from abstracts, without photos |
 | Thu Dec 10 | [Invited talk 5: the knowledge box](invited-talk-5-the-knowledge-box.md) | Shannon Vallor on knowledge abundance and epistemic dispossession, three questions from the floor, and what we take from it |
 | Thu Dec 10 | [Sejnowski-Hinton Prize lecture: elastic weight consolidation, nine years on](sejnowski-hinton-prize-ewc.md) | The 2026 prize lecture on the 2017 catastrophic forgetting paper, what the field found missing, the closing hypothesis on interference and scale, and what we take from it |
+| Thu Dec 10 | [Invited talk 6: the future of AI evaluation](invited-talk-6-the-future-of-ai-evaluation.md) | José Hernández-Orallo on evaluation as instance-level prediction, capability versus performance, five assumptions that no longer hold, six questions from the floor, and what we take from it |
 | Dec 8–10 | [Oral papers: a Top 10 from full-paper reads](orals/sydney-top10.md) | 92 Sydney orals graded from abstracts, the top 21 read in full by two caretakers, what the papers' bodies changed, and three experiment seeds reviewed |
 | Dec 8–10 | [Oral papers: a Top 10 for each day](orals/by-day.md) | The same ranking split into Dec 8, Dec 9 and Dec 10, with slots, and which entries rest on a full read or on the abstract only |
 
