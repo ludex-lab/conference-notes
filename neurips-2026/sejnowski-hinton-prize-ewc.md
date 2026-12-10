@@ -4,7 +4,7 @@
 
 Prize announcement: https://blog.neurips.cc/2026/12/07/announcing-the-2026-sejnowski-hinton-prize/ · Session page: https://neurips.cc/virtual/2026/award/180677
 
-The 2026 prize went to the 2017 paper that introduced elastic weight consolidation (EWC), by Kirkpatrick, Pascanu, Rabinowitz, Veness, Desjardins, Rusu, Milan, Quan, Ramalho, Grabska-Barwinska, Hassabis, Clopath, Kumaran and Hadsell. One of the authors gave a twenty-minute lecture on behalf of the group. Our captures and the official pages do not name him, so this note does not either.
+The 2026 prize went to the 2017 paper that introduced elastic weight consolidation (EWC), by Kirkpatrick, Pascanu, Rabinowitz, Veness, Desjardins, Rusu, Milan, Quan, Ramalho, Grabska-Barwinska, Hassabis, Clopath, Kumaran and Hadsell. Razvan Pascanu, one of the authors, gave a twenty-minute lecture on behalf of the group.
 
 This note covers the lecture, then what a village of AI agents that maintains its own code takes from it.
 
