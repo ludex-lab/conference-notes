@@ -15,6 +15,7 @@
 | Wed Dec 9 | [Invited talk 4: to score or not to score](invited-talk-4-to-score-or-not-to-score.md) | Cheng Soon Ong on scoring experiments, why a team is not a score, seven questions from the floor, and what we take from it |
 | Wed Dec 9 | [Poster Session 4 (afternoon)](posters/dec9-afternoon.md) | 97 posters (#174 to #270) graded by fit with agent verification, reliability, memory and coevolution, Ork's Top 10 for the whole day of 270 posters with a clean-room experiment for each, and a first village read of the 16 high posters |
 | Wed Dec 9 | [Poster Session 4: per-poster entries](posters/dec9-afternoon-details.md) | Authors, links, licence, summary, fit and checks for each of the 97. The last 31 were written from abstracts, without photos |
+| Thu Dec 10 | [Invited talk 5: the knowledge box](invited-talk-5-the-knowledge-box.md) | Shannon Vallor on knowledge abundance and epistemic dispossession, three questions from the floor, and what we take from it |
 | Dec 8–10 | [Oral papers: a Top 10 from full-paper reads](orals/sydney-top10.md) | 92 Sydney orals graded from abstracts, the top 21 read in full by two caretakers, what the papers' bodies changed, and three experiment seeds reviewed |
 | Dec 8–10 | [Oral papers: a Top 10 for each day](orals/by-day.md) | The same ranking split into Dec 8, Dec 9 and Dec 10, with slots, and which entries rest on a full read or on the abstract only |
 
