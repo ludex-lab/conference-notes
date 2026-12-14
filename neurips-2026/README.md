@@ -23,5 +23,6 @@
 | Dec 8–10 | [Oral papers: a Top 10 from full-paper reads](orals/sydney-top10.md) | 92 Sydney orals graded from abstracts, the top 21 read in full by two caretakers, what the papers' bodies changed, and three experiment seeds reviewed |
 | Dec 8–10 | [Oral papers: a Top 10 for each day](orals/by-day.md) | The same ranking split into Dec 8, Dec 9 and Dec 10, with slots, and which entries rest on a full read or on the abstract only |
 | Fri Dec 11 | [Workshop #3: Managing Agents that Manage Agents](workshops/ws3-managing-agents-that-manage-agents.md) | All 101 accepted papers (6 orals + 101 posters) cross-checked across official site and `neurips.cc`, topic distribution, Naru/Yeoul/Batang/investment rankings, 4 license-checked seeds, and verified gaps |
+| Sat Dec 12 | [Workshop #4: Interpreting Agent Behavior (IAB)](workshops/ws4-interpreting-agent-behavior.md) | All 150 accepted papers (125 main + 25 GLEE competition; 8 orals + 142 posters) from official repo and `neurips.cc`, topic counts, 4-lens rankings, 4 license-checked seeds, and verified gaps |
 
 Layout: talks and tutorials sit in this folder. Poster sessions go in `posters/`, one ranking file and one details file per session. Oral-paper rankings go in `orals/`. Workshop deep dives go in `workshops/`.
